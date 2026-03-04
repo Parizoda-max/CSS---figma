@@ -1,0 +1,148 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  text-decoration: none;
+  list-style: none;
+  background-color: rgb(222, 234, 244);
+}
+
+.section1 {
+  width: 1440px;
+  height: 1624px;
+  padding: 30px;
+}
+
+.box {
+  width: 1280px;
+  height: 194px;
+  display: flex;
+  justify-content: space-between;
+  /* justify-content: stretch; */
+  justify-content: center;
+}
+
+.box__div--text {
+  width: 211px;
+  height: 32px;
+  gap: 16px;
+  font-weight: 700;
+  font-style: Bold;
+  font-size: 24px;
+  line-height: 100%;
+  letter-spacing: 0%;
+}
+
+.box__div--title {
+  width: 531px;
+  height: 150px;
+  font-weight: 700;
+  font-size: 56px;
+  color: #333333;
+}
+.box__div {
+  flex-direction: column;
+  display: flex;
+  width: 903px;
+  height: 194px;
+}
+.box__btn {
+  width: 182px;
+  height: 66px;
+  border-radius: 40px;
+  font-weight: 700;
+  margin-top: 20px;
+  font-size: 20px;
+  color: #ffffff;
+  background-color: #131212;
+}
+
+.wrapper {
+  width: 1280px;
+  height: 1278px;
+  gap: 40px;
+}
+.card {
+  width: 405px;
+  height: 619px;
+  border-radius: 24px;
+  padding: 32px;
+  gap: 16px;
+  background-color: #ffffff;
+}
+
+b {
+  width: 38px;
+  height: 38px;
+  font-weight: 500;
+  font-size: 32px;
+  color: #0000004d;
+  background-color: #ffffff;
+}
+h5 {
+  width: 340px;
+  height: 38px;
+  font-weight: 500;
+  font-size: 32px;
+  color: #00000080;
+  line-height: 100%;
+  background-color: #ffffff;
+}
+
+.btn {
+  display: flex;
+  gap: 8px;
+  background-color: #ffffff;
+}
+
+.btn1 {
+  width: 135;
+  height: 35;
+  gap: 8px;
+  border-width: 1px;
+  padding: 8px 16px;
+  border: 1px solid #00000080;
+  border-radius: 32px;
+  gap: 8px;
+  background-color: #ffffff;
+  color: #00000080;
+}
+
+.btn2 {
+  width: 135;
+  height: 35;
+  gap: 8px;
+  border-width: 1px;
+  padding: 8px 16px;
+  border: 1px solid #00000080;
+  border-radius: 32px;
+  gap: 8px;
+  background-color: #ffffff;
+  color: #00000080;
+}
+
+.img1 {
+  width: 341px;
+  height: 345px;
+  margin-top: 20px;
+}
+
+.btn3 {
+  width: 112px;
+  height: 35px;
+  border-radius: 32px;
+  background-color: #131212;
+  color: #ffffff;
+  font-weight: 700;
+  font-size: 14px;
+  align-items: center;
+  justify-content: center;
+  margin-top: 16px;
+}
+
+.wrapper {
+  display: flex;
+  gap: 32px;
+  margin: auto;
+  flex-wrap: wrap;
+}
